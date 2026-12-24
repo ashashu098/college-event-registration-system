@@ -37,8 +37,9 @@
 
             <div class="form-group">
                 <label for="description">Description</label>
- <textarea id="description" name="description" rows="4"
-          maxlength="1000" placeholder="Brief summary of the event...">            </div>
+<textarea id="description" name="description" rows="4"
+          maxlength="1000" placeholder="Brief summary of the event...">{{ event.get('description', '') if event else '' }}</textarea>
+           </div>
 
             <div class="form-row">
                 <div class="form-group">
